@@ -1,8 +1,5 @@
 bugfixes: Correcciones de errores
 cat_lobby_multiplayer: Sala y multijugador
-ui.detect-game-variant-upon-launch-and-set-steam-appid-txt: Detectar la variante del juego al iniciar y configurar
-  steam_appid.txt
-? ui.steam-may-be-confused-on-which-game-variant-you-launch-if-not-launched-from-within-steam-this-feature-sets-steam-s-meta-file-so-it-recognizes-it-correctly
-: Si el juego no se inicia desde Steam, Steam puede confundir la variante. Esta función configura el archivo de
-  metadatos de Steam para que la reconozca correctamente.
+steam_appid: Ayudar a Steam a reconocer el juego
+steam_appid_text: Ayuda a Steam a reconocer el juego cuando lo inicias fuera de Steam.
 tags.multiplayer: Multijugador

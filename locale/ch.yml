@@ -1,6 +1,5 @@
 bugfixes: 错误修复
 cat_lobby_multiplayer: 大厅与多人游戏
-ui.detect-game-variant-upon-launch-and-set-steam-appid-txt: 启动时检测游戏版本并设置 steam_appid.txt
-? ui.steam-may-be-confused-on-which-game-variant-you-launch-if-not-launched-from-within-steam-this-feature-sets-steam-s-meta-file-so-it-recognizes-it-correctly
-: 若不是从 Steam 内启动游戏，Steam 可能无法正确识别游戏版本。此功能设置 Steam 的元数据文件，使其正确识别。
+steam_appid: 让 Steam 识别游戏
+steam_appid_text: 在 Steam 之外启动游戏时，帮助 Steam 正确识别游戏。
 tags.multiplayer: 多人游戏

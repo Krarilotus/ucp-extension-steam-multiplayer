@@ -1,8 +1,5 @@
 bugfixes: Hata düzeltmeleri
 cat_lobby_multiplayer: Lobi ve çok oyunculu
-ui.detect-game-variant-upon-launch-and-set-steam-appid-txt: Başlangıçta oyun sürümünü algıla ve steam_appid.txt
-  dosyasını ayarla
-? ui.steam-may-be-confused-on-which-game-variant-you-launch-if-not-launched-from-within-steam-this-feature-sets-steam-s-meta-file-so-it-recognizes-it-correctly
-: Oyun Steam dışından başlatılırsa Steam hangi sürümün açıldığını karıştırabilir. Bu özellik, doğru tanınması için
-  Steam’in meta veri dosyasını ayarlar.
+steam_appid: Steam’in oyunu tanımasını sağla
+steam_appid_text: Oyunu Steam dışından başlattığınızda Steam’in oyunu tanımasına yardımcı olur.
 tags.multiplayer: Çok oyunculu

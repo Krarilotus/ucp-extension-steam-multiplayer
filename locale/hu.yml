@@ -1,8 +1,5 @@
 bugfixes: Hibajavítások
-cat_lobby_multiplayer: Előtér és többjátékos mód
-ui.detect-game-variant-upon-launch-and-set-steam-appid-txt: A játékváltozat felismerése indításkor és a steam_appid.txt
-  beállítása
-? ui.steam-may-be-confused-on-which-game-variant-you-launch-if-not-launched-from-within-steam-this-feature-sets-steam-s-meta-file-so-it-recognizes-it-correctly
-: Ha nem a Steamből indítod a játékot, a Steam tévesen ismerheti fel a változatot. Ez a funkció beállítja a Steam
-  metaadatfájlját a helyes felismeréshez.
+cat_lobby_multiplayer: Lobbi és többjátékos mód
+steam_appid: A Steam ismerje fel a játékot
+steam_appid_text: Segít a Steamnek felismerni a játékot, ha nem a Steamből indítod.
 tags.multiplayer: Többjátékos

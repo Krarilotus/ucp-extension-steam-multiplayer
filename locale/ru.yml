@@ -1,7 +1,5 @@
 bugfixes: Исправления ошибок
 cat_lobby_multiplayer: Лобби и сетевая игра
-ui.detect-game-variant-upon-launch-and-set-steam-appid-txt: Определять вариант игры при запуске и задавать steam_appid.txt
-? ui.steam-may-be-confused-on-which-game-variant-you-launch-if-not-launched-from-within-steam-this-feature-sets-steam-s-meta-file-so-it-recognizes-it-correctly
-: При запуске не через Steam он может неверно определить вариант игры. Эта функция задаёт файл метаданных Steam
-  для правильного распознавания.
+steam_appid: Помочь Steam распознать игру
+steam_appid_text: Помогает Steam распознать игру, если она запущена не через Steam.
 tags.multiplayer: Сетевая игра
