@@ -1,4 +1,5 @@
-ui.steam-multiplayer: Steam-Mehrspieler
+bugfixes: Fehlerkorrekturen
+cat_lobby_multiplayer: Lobby und Mehrspieler
 ui.detect-game-variant-upon-launch-and-set-steam-appid-txt: Spielvariante beim Start erkennen und steam_appid.txt
   setzen
 ? ui.steam-may-be-confused-on-which-game-variant-you-launch-if-not-launched-from-within-steam-this-feature-sets-steam-s-meta-file-so-it-recognizes-it-correctly
